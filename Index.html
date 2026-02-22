@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soundboard App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mi Tablero de Sonidos</h1>
+        <p>Haz clic en una imagen para reproducir el audio</p>
+    </header>
+
+    <main class="soundboard-container">
+        <div class="sound-item" onclick="playSound('audio1')">
+            <img src="assets/imagen1.jpg" alt="Descripción sonido 1">
+            <p>Sonido 1</p>
+            <audio id="audio1" src="assets/sonido1.mp3"></audio>
+        </div>
+
+        <div class="sound-item" onclick="playSound('audio2')">
+            <img src="assets/imagen2.jpg" alt="Descripción sonido 2">
+            <p>Sonido 2</p>
+            <audio id="audio2" src="assets/sonido2.mp3"></audio>
+        </div>
+
+        </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
